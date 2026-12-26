@@ -1,0 +1,11 @@
+[
+    {
+        "roll_no": "123",
+        "name": "Kuldeep",
+        "marks": {
+            "Mathematics": 90.0,
+            "Chemistry": 85.0,
+            "Physics": 88.0
+        }
+    }
+]
