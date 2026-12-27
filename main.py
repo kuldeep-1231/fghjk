@@ -61,7 +61,7 @@ def get_valid_roll_no():
 def get_valid_marks(subject):
     while True:
         try:
-            marks = float(input(f"Enter the marks of {subject}"))
+            marks = float(input(f"Enter the marks of {subject}:"))
 
             if 0<= marks <=100:
                 return marks  
@@ -123,7 +123,7 @@ def add_student(students):
     roll_no = get_valid_roll_no()
 
     for student in students:
-        if students["roll_no"] == roll_no:
+        if student["roll_no"] == roll_no:
             print("Error.Roll number already exists.")
             return 
 
@@ -162,9 +162,11 @@ def search_student(students):
     roll_no = get_valid_roll_no()
 
     for student in students:
-        if students["roll_no"] == roll_no:
+        if student["roll_no"] == roll_no:
             print("Student found")
-            display_student()
+            display_student(student)
+            return
+
 
     print("Student not found.")
 
