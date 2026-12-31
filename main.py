@@ -100,7 +100,7 @@ def calculate_result(student):
         if marks < PASS_MARK:
             return "Fail"
 
-        return "Pass"
+    return "Pass"
 
 
 def display_student(student):
