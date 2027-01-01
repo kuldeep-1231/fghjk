@@ -132,6 +132,17 @@ def get_topper(students):
     
     return toppers
 
+
+def student_response(student):
+
+    student_data = student.copy()
+
+    student_data["total"] = calculate_total(student)
+    student_data["percentage"] = round(calculate_percentage(student),2)
+    student_data["result"] = calculate_result(student)
+
+    return student_data
+
     
         
 

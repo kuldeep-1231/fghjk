@@ -18,3 +18,6 @@ class StudentResponse(BaseModel):
     name: str
     roll_no: int
     marks: Marks
+    total: int
+    percentage: float
+    result: str
