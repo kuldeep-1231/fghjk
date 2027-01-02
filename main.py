@@ -25,7 +25,7 @@ def create_student(student_data: StudentCreate):
         raise HTTPException(status_code= status.HTTP_500_INTERNAL_SERVER_ERROR,
                             detail= "Could not save student")
 
-    return new_student
+    return functions.student_response(new_student)
 
 
 @app.get("/students", response_model= List[StudentResponse])
@@ -83,7 +83,7 @@ def update_a_student(roll_no: int, updated_data: StudentUpdate):
         raise HTTPException(status_code= status.HTTP_500_INTERNAL_SERVER_ERROR,
                             detail= "Could not save student")
 
-    return functions.get_student(students, roll_no)
+    return functions.student_response(functions.get_student(students, roll_no))
 
 
 @app.delete("/students/{roll_no}")
